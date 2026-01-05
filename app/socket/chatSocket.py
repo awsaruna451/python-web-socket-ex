@@ -7,6 +7,7 @@ logger = logging.getLogger(__name__)
 router = APIRouter()
 
 
+
 @router.websocket("/chat")
 async def websocket_endpoint(websocket: WebSocket):
     """
